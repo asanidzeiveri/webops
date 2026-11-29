@@ -362,6 +362,13 @@ line-height: 1.2;
         font-size: 20px;
 
     }
+    #info .textitemleft h2{
+      font-family: 'linksfont';
+      padding: 20px;
+      color: white;
+      font-size: 18px;
+
+  }
     
     #info .button a{
         color: white;
@@ -980,7 +987,7 @@ font-family: 'linksfont';
   }
   .hero-content p{
    
-    font-size: 10px;
+    font-size: 14px;
   }
   .media-image {
     width: 200px; 

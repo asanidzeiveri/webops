@@ -1,7 +1,5 @@
 
-// ==========================================
 // RESPONSIVE NAVIGATION / HAMBURGER MENU
-// ==========================================
 
 const hamburger = document.querySelector('.hamburger');
 const navLinks = document.querySelector('.nav-links');
@@ -22,10 +20,7 @@ if (hamburger && navLinks) {
     }
 }
 
-
-// ==========================================
 // LIGHT-DARK THEME TOGGLE
-// ==========================================
 
 const themeStylesheet = document.getElementById("themeStylesheet");
 const themeToggle = document.getElementById("themeToggle");
@@ -156,9 +151,7 @@ if (themeToggle && themeStylesheet) {
     }
 }
 
-// ==========================================
 // OPTIONAL ELEMENT WARNINGS
-// ==========================================
 
 // Logo
 if (!logo) {
