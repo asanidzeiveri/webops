@@ -1,15 +1,15 @@
 /* Define the custom font and link the files */
 @font-face {
     font-family: 'monserat';
-    src: url('fonts/static/Montserrat-Bold.ttf');      
+    src: url('fonts/alk-sanet.ttf');      
   }
   @font-face {
     font-family: 'linksfont';
-    src: url('fonts/alk-sanet.ttf');      
+    src: url('fonts/bpg_nino.otf');      
   }
   @font-face{
     font-family: 'square';
-    src: url('fonts/bpg_extrasquare_2009.ttf');
+    src: url('fonts/NotoSansGeorgian-Regular.ttf');
   }
 
   /* NAVIGATION BAR STYLING */
